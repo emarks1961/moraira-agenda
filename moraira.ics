@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Visita de los Reyes Magos
 DTSTART;TZID=Europe/Madrid:20270105T000000
 DTEND;TZID=Europe/Madrid:20270105T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:00e7760e863f1036bd428f291b9ffafb675c76ff@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -27,17 +27,6 @@ CATEGORIES:Kunst & cultuur
 LOCATION:Xàbia
 TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-21
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cuentacuentos infantil con marionetas: Contes que desfan nucs
-DTSTART;TZID=Europe/Madrid:20261120T000000
-DTEND;TZID=Europe/Madrid:20261120T020000
-DTSTAMP:20261028T140136Z
-UID:06248457062caa20494ca9fccb6ab14d210deef6@moraira-calendar
-CATEGORIES:Familie
-LOCATION:Xàbia
-TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"A les 8 al bar Eusebi" de Salvi Danés
@@ -88,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Concierto de reyes de Marinae Ensemble
 DTSTART;TZID=Europe/Madrid:20270106T000000
 DTEND;TZID=Europe/Madrid:20270106T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:1633b807fa2826a1ef8b41c3c0403bf48f56bef0@moraira-calendar
 CATEGORIES:Muziek
 LOCATION:Xàbia
@@ -99,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Film Music: John Williams & Hans Zimmer
 DTSTART;TZID=Europe/Madrid:20270124T000000
 DTEND;TZID=Europe/Madrid:20270124T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:1749c881f2ed3d64411211c38d3aa1e855c3ebbe@moraira-calendar
 CATEGORIES:Muziek
 DESCRIPTION:JOHN WILLIAMS & HANS ZIMMER Domingo\, 24 de enero de 2027 en 1
@@ -153,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:Shado Magic Show - Cleptómago
 DTSTART;TZID=Europe/Madrid:20270109T000000
 DTEND;TZID=Europe/Madrid:20270109T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:25ac53c8056cb1868badc9fcbccaf377af9df5b0@moraira-calendar
 CATEGORIES:Theater & film
 DESCRIPTION:Saturday 9 January\, at 8.30 pm\, at the Auditori Teulada Mora
@@ -167,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:Bendición animales San Antonio Abad
 DTSTART;TZID=Europe/Madrid:20270117T000000
 DTEND;TZID=Europe/Madrid:20270117T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:284ac0f46f9c91e354b417ed2f533cba9b569d19@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -189,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Malu Quince Tour
 DTSTART;TZID=Europe/Madrid:20270129T210000
 DTEND;TZID=Europe/Madrid:20270129T230000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:2b4381b4ff31de8a202800e4c8dfb627dce72df2@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:MALU QUINCE TOUR Viernes\, 29 de enero 21h
@@ -202,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Masterclass solidaria de Zumba por la lucha contra el cáncer
 DTSTART;TZID=Europe/Madrid:20270124T000000
 DTEND;TZID=Europe/Madrid:20270124T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:3045ed0310af2dd38d9d49196b168ce09adc105d@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -235,21 +224,25 @@ URL:https://www.auditoriteuladamoraira.es/atm/web_php/index.php?contenido=
  esdev&idEsdev=605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Germanes de Shakespeare. Recital poético y musical.
-DTSTART;TZID=Europe/Madrid:20261121T000000
-DTEND;TZID=Europe/Madrid:20261121T020000
-DTSTAMP:20261028T140136Z
-UID:37e24294a1dccee736fc9e7eeb1ecee180f7096c@moraira-calendar
-CATEGORIES:Theater & film
-LOCATION:Xàbia
+SUMMARY:EL CANT DE LA SIBIL·LA. Medieval Liturgical Drama
+DTSTART;TZID=Europe/Madrid:20261223T000000
+DTEND;TZID=Europe/Madrid:20261223T020000
+DTSTAMP:20261209T222736Z
+UID:3b0639d5c42b9d3cbf2fde401edf4277c968badf@moraira-calendar
+CATEGORIES:Kunst & cultuur
+DESCRIPTION:Wednesday 23 December\, at 8.30 pm\, in the Plaza de los Porxe
+ s and at the Church of Santa Caterina Màrtir
+LOCATION:Moraira
 TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
+URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
+ esdeveniments_coconut&idEsdev=2113&title=el-cant-de-la-sibilla-medieval-li
+ turgical-drama&lang=4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christmas Market
 DTSTART;TZID=Europe/Madrid:20261219T000000
 DTEND;TZID=Europe/Madrid:20261220T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:3bd02948ebb67cdf97ee1f640daed353b84ca41d@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:Saturday 19 and Sunday 20 December in the Plaza de la Constitu
@@ -263,23 +256,12 @@ BEGIN:VEVENT
 SUMMARY:Taller en PlayJove: Crea tu lienzo
 DTSTART;TZID=Europe/Madrid:20270129T000000
 DTEND;TZID=Europe/Madrid:20270129T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:3f1dfa7e21143bc59a94311c2ef91aa8562b3a18@moraira-calendar
 CATEGORIES:Kunst & cultuur
 LOCATION:Xàbia
 TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-12-03
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Celebración: Dia de los Derechos de la Infancia y Adolescencia
-DTSTART;TZID=Europe/Madrid:20261122T000000
-DTEND;TZID=Europe/Madrid:20261122T020000
-DTSTAMP:20261028T140136Z
-UID:434f569c90d05ed0e46e7a2dea5b723da285ed52@moraira-calendar
-CATEGORIES:Overig
-LOCATION:Xàbia
-TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Experiencia de Apiturismo
@@ -296,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:Granadella Trail Xàbia 2027
 DTSTART;TZID=Europe/Madrid:20270130T000000
 DTEND;TZID=Europe/Madrid:20270131T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:452ab5e41687776c086d45608d7776018fdd12ed@moraira-calendar
 CATEGORIES:Sport & buiten
 LOCATION:Xàbia
@@ -360,10 +342,25 @@ TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-11-25
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Opening: Grammars of Volume\, An Overview of Contemporary Sculptur
+ e
+DTSTART;TZID=Europe/Madrid:20261211T000000
+DTEND;TZID=Europe/Madrid:20270606T000000
+DTSTAMP:20261209T222736Z
+UID:568c216a69739df3f83636ffd308a29f6bd4a886@moraira-calendar
+CATEGORIES:Kunst & cultuur
+DESCRIPTION:Friday 11 December at 7.00 pm at the Auditori Teulada Moraira
+LOCATION:Auditori Teulada Moraira
+TRANSP:TRANSPARENT
+URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
+ esdeveniments_coconut&idEsdev=2116&title=opening-grammars-of-volume-an-ove
+ rview-of-contemporary-sculpture&lang=4
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Johann Strauss - Gran Concierto de Año Nuevo
 DTSTART;TZID=Europe/Madrid:20270108T000000
 DTEND;TZID=Europe/Madrid:20270108T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:57b1771a704e93bff6245f2d3616feb81489f2ae@moraira-calendar
 CATEGORIES:Muziek
 DESCRIPTION:JOHANN STRAUSS - GRAN CONCIERTO DE AÑO NUEVO Viernes\, 8 de e
@@ -410,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:"Miradas encontradas" de Ernesto García Lledó
 DTSTART;TZID=Europe/Madrid:20261204T000000
 DTEND;TZID=Europe/Madrid:20270110T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:5e197e68b6c61c195a39c0e6c1b472c2857d8572@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -421,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:"CREMÀ" del Pino de San Antonio Abad
 DTSTART;TZID=Europe/Madrid:20270116T000000
 DTEND;TZID=Europe/Madrid:20270116T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:5f1f975aa2b5bf4cf52343fa6b3ddd0437eed063@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -432,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:El Monstre Petorro
 DTSTART;TZID=Europe/Madrid:20261213T120000
 DTEND;TZID=Europe/Madrid:20261213T140000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:6170717290314481ab447593ce1f3e3f2c8a4c08@moraira-calendar
 CATEGORIES:Familie
 DESCRIPTION:EL MONSTRE PETORRO. Diumenge 13 de desembre.\, 12h.
@@ -456,7 +453,7 @@ BEGIN:VEVENT
 SUMMARY:"De tierra y Piel" de Antonio M-Cattáneo
 DTSTART;TZID=Europe/Madrid:20261204T000000
 DTEND;TZID=Europe/Madrid:20270110T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:62b5edfde729c47d337e4d03ddbccf30feb61b4a@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -490,7 +487,7 @@ BEGIN:VEVENT
 SUMMARY:"Bous al Carrer"
 DTSTART;TZID=Europe/Madrid:20270121T000000
 DTEND;TZID=Europe/Madrid:20270124T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:6b556f9635f923af52ae1de19fe32af169a5fb09@moraira-calendar
 CATEGORIES:Fiesta & traditie
 LOCATION:Xàbia
@@ -501,7 +498,7 @@ BEGIN:VEVENT
 SUMMARY:Campamento real y recepción de cartas para los Reyes Magos
 DTSTART;TZID=Europe/Madrid:20270102T000000
 DTEND;TZID=Europe/Madrid:20270103T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:6bf0132c2e1c8cb40c9c745959b44640f8ecf330@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -531,6 +528,21 @@ TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-11-04
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Swim Across\, Christmas 2026
+DTSTART;TZID=Europe/Madrid:20261219T000000
+DTEND;TZID=Europe/Madrid:20261219T020000
+DTSTAMP:20261209T222736Z
+UID:78454fd8d6a4751fbfa4e093b132941214fc206e@moraira-calendar
+CATEGORIES:Sport & buiten
+DESCRIPTION:Saturday 19 December at 09:30\, starting from the Moraira Yach
+ t Club
+LOCATION:Moraira
+TRANSP:TRANSPARENT
+URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
+ esdeveniments_coconut&idEsdev=2117&title=5th-swim-across-christmas-2026&la
+ ng=4
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:IV Sant Silvestre Perrestre
 DTSTART;TZID=Europe/Madrid:20261227T000000
 DTEND;TZID=Europe/Madrid:20261227T020000
@@ -556,7 +568,7 @@ BEGIN:VEVENT
 SUMMARY:Childrens Theatre: the Great Show of the Farting Monster
 DTSTART;TZID=Europe/Madrid:20261213T000000
 DTEND;TZID=Europe/Madrid:20261213T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:82f40f9fd5412570bd56668eeeb2bb53c6f3bd73@moraira-calendar
 CATEGORIES:Theater & film
 DESCRIPTION:Sunday 13 December at 12:00 at the Auditori Teulada Moraira
@@ -570,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:Belén Hebreo en el Museo de Xàbia
 DTSTART;TZID=Europe/Madrid:20261211T000000
 DTEND;TZID=Europe/Madrid:20270106T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:8376dd64820822a53c602ac480c238bdd0c22e59@moraira-calendar
 CATEGORIES:Kunst & cultuur
 LOCATION:Xàbia
@@ -593,7 +605,7 @@ BEGIN:VEVENT
 SUMMARY:It's Already Christmas in Teulada Moraira
 DTSTART;TZID=Europe/Madrid:20261204T000000
 DTEND;TZID=Europe/Madrid:20270109T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:892c4533d650d91d5b7d96c4ac772da1c79b5b06@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:From Friday 4 December to Saturday 9 January\, in Teulada Mora
@@ -644,7 +656,7 @@ BEGIN:VEVENT
 SUMMARY:Underwater Christmas Tree Planting
 DTSTART;TZID=Europe/Madrid:20261213T000000
 DTEND;TZID=Europe/Madrid:20261213T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:98550902d2c9e7b28414895f9b5eabd1b8c71214@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:Sunday 13 December from 9.30 am at the Moraira Yacht Club
@@ -653,17 +665,6 @@ TRANSP:TRANSPARENT
 URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
  esdeveniments_coconut&idEsdev=2110&title=underwater-christmas-tree-plantin
  g&lang=4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concierto Santa Cecília Banda CAM Xàbia
-DTSTART;TZID=Europe/Madrid:20261121T000000
-DTEND;TZID=Europe/Madrid:20261121T020000
-DTSTAMP:20261028T140136Z
-UID:9994d6e8dfc946d72bcd8f7a4b7cc6bbd2f0e515@moraira-calendar
-CATEGORIES:Muziek
-LOCATION:Xàbia
-TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sesión Club de Lectura en Valencià: La nit de les papallones de 
@@ -681,7 +682,7 @@ BEGIN:VEVENT
 SUMMARY:Experiencia de Apiturismo
 DTSTART;TZID=Europe/Madrid:20270109T000000
 DTEND;TZID=Europe/Madrid:20270109T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:a438b3faa06fbdfcd87bf94ef0b0e82288824042@moraira-calendar
 CATEGORIES:Gastronomie & wijn
 LOCATION:Xàbia
@@ -692,7 +693,7 @@ BEGIN:VEVENT
 SUMMARY:Parque Infantil
 DTSTART;TZID=Europe/Madrid:20270123T000000
 DTEND;TZID=Europe/Madrid:20270123T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:a4644717d114f8409a630a19b1b061f789c45f52@moraira-calendar
 CATEGORIES:Familie
 LOCATION:Xàbia
@@ -734,17 +735,6 @@ TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-11-04
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Estrategias de disciplina positiva
-DTSTART;TZID=Europe/Madrid:20261124T000000
-DTEND;TZID=Europe/Madrid:20261124T020000
-DTSTAMP:20261028T140136Z
-UID:ae5cf18672faab3900de2f13dbcb5b4b15d8d91d@moraira-calendar
-CATEGORIES:Overig
-LOCATION:Xàbia
-TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Acto institucional conmemoración 25 de noviembre\, Día Internaci
  onal de la Eliminación de la Violencia contra la Mujer
 DTSTART;TZID=Europe/Madrid:20261125T000000
@@ -761,7 +751,7 @@ SUMMARY:Concierto Santa Cecilia Societat Lírica i Musical de Benissa VIUR
  E
 DTSTART;TZID=Europe/Madrid:20261128T190000
 DTEND;TZID=Europe/Madrid:20261128T210000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:b93d38320f0433d78de79892dde36b3877732f60@moraira-calendar
 CATEGORIES:Muziek
 DESCRIPTION:Concierto Santa Cecilia Societat Lírica i Musical de Benissa 
@@ -820,24 +810,10 @@ TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-09-23
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Saint Cecilia Festval - Patron Saint of Music
-DTSTART;TZID=Europe/Madrid:20261114T000000
-DTEND;TZID=Europe/Madrid:20261121T000000
-DTSTAMP:20261118T162749Z
-UID:c72b03fda1685b21ec5069dcb022cc15fb2800df@moraira-calendar
-CATEGORIES:Muziek
-DESCRIPTION:From 14 to 21 November\, at the Auditori Teulada in Moraira
-LOCATION:Auditori Teulada Moraira
-TRANSP:TRANSPARENT
-URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
- esdeveniments_coconut&idEsdev=2104&title=saint-cecilia-festval-patron-sain
- t-of-music&lang=4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sant Sebastià Fest
 DTSTART;TZID=Europe/Madrid:20270122T000000
 DTEND;TZID=Europe/Madrid:20270123T000000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:ca4456596d3490f1bc3363f57ab68c5a7b00eec7@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
@@ -848,7 +824,7 @@ BEGIN:VEVENT
 SUMMARY:EL CASCANUECES -International Ballet Company
 DTSTART;TZID=Europe/Madrid:20261219T180000
 DTEND;TZID=Europe/Madrid:20261219T200000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:d095ff9e39bdeb47d1dba2b47dbb8959bd1aa62b@moraira-calendar
 CATEGORIES:Theater & film
 DESCRIPTION:EL CASCANUECES -International Ballet Company. Sábado 19 dicie
@@ -870,10 +846,23 @@ TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-09-23
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LA SAGA\, con Fernando Tejero
+DTSTART;TZID=Europe/Madrid:20270130T190000
+DTEND;TZID=Europe/Madrid:20270130T210000
+DTSTAMP:20261209T222736Z
+UID:d55ff8c07d6f28b39d46730ed6058c1c777acf1f@moraira-calendar
+CATEGORIES:Overig
+DESCRIPTION:LA SAGA\, con Fernando Tejero Sábado\, 30 de enero. 19h
+LOCATION:Auditori Teulada Moraira
+TRANSP:TRANSPARENT
+URL:https://www.auditoriteuladamoraira.es/atm/web_php/index.php?contenido=
+ esdev&idEsdev=630
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:1st Nautical Market
 DTSTART;TZID=Europe/Madrid:20261212T000000
 DTEND;TZID=Europe/Madrid:20261212T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:d59e8b2b54b5b0508981f7ecb13f1780338b32aa@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:Saturday 12 December from 09:00 to 14:00 at the Moraira Yacht 
@@ -882,17 +871,6 @@ LOCATION:Moraira
 TRANSP:TRANSPARENT
 URL:https://www.turismoteuladamoraira.com/ttm/web_php/index.php?contenido=
  esdeveniments_coconut&idEsdev=2111&title=1st-nautical-market&lang=4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Riurau Dansa Film Festival
-DTSTART;TZID=Europe/Madrid:20261120T000000
-DTEND;TZID=Europe/Madrid:20261120T020000
-DTSTAMP:20261028T140136Z
-UID:dbc4b3e994f15c9a59ac0717f80d258bf4257bc5@moraira-calendar
-CATEGORIES:Fiesta & traditie
-LOCATION:Xàbia
-TRANSP:TRANSPARENT
-URL:https://en.xabia.org/agendas/ver/1075/1/2026-10-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Diciembre a PlayJove: ¿Le gusto? ¿Me gusta? ¿Estamos saliendo?
@@ -909,12 +887,25 @@ BEGIN:VEVENT
 SUMMARY:Recogida cartas Reyes Magos
 DTSTART;TZID=Europe/Madrid:20270103T000000
 DTEND;TZID=Europe/Madrid:20270103T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:e950a95a7f9ac7a479701e06b17640f23135b2cc@moraira-calendar
 CATEGORIES:Overig
 LOCATION:Xàbia
 TRANSP:TRANSPARENT
 URL:https://en.xabia.org/agendas/ver/1075/1/2026-12-03
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gramáticas del Volumen
+DTSTART;TZID=Europe/Madrid:20261211T000000
+DTEND;TZID=Europe/Madrid:20261211T020000
+DTSTAMP:20261209T222736Z
+UID:ec07ec7a94f60bd5c78f31be8b5277bfbf93ba19@moraira-calendar
+CATEGORIES:Overig
+DESCRIPTION:GRAMÁTICAS DEL VOLUMEN
+LOCATION:Auditori Teulada Moraira
+TRANSP:TRANSPARENT
+URL:https://www.auditoriteuladamoraira.es/atm/web_php/index.php?contenido=
+ esdev&idEsdev=631
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Navidad en PlayJove: Monta tu puzzle 3D
@@ -957,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:Alabama Gospel Choir Auditori Teulada Moraira
 DTSTART;TZID=Europe/Madrid:20261227T000000
 DTEND;TZID=Europe/Madrid:20261227T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:f41c7a86e24801491a6e72434c1c29b0eb04c01a@moraira-calendar
 CATEGORIES:Overig
 DESCRIPTION:ALABAMA GOSPEL CHOIR AUDITORI TEULADA MORAIRA Domingo\, 27 de 
@@ -995,7 +986,7 @@ SUMMARY:Sesión Club de Lectura en Valencià: La passadora de Laia Perearn
  au
 DTSTART;TZID=Europe/Madrid:20270118T000000
 DTEND;TZID=Europe/Madrid:20270118T020000
-DTSTAMP:20261203T090226Z
+DTSTAMP:20261209T222736Z
 UID:fd391314e62afdaa112399fa967db9f23e07c9cd@moraira-calendar
 CATEGORIES:Kunst & cultuur
 LOCATION:Xàbia
